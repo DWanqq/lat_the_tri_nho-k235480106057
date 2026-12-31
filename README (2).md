@@ -2,7 +2,7 @@
 
 - **Mã học phần:** TEE0419
 - **Bài tập:** Bài tập số 2 — Vibe coding ứng dụng Android với Google AI Studio
-- **Đề tài:** Xây dựng ứng dụng trò chơi **Lật Thẻ Trí Nhớ (Memory Match)** trên Android
+- **Đề tài:** Xây dựng ứng dụng trò chơi **Lật Thẻ Trí Nhớ (Memory Match)** trên Android 
 
 ## Thông tin tác giả
 
