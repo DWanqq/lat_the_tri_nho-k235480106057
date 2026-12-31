@@ -8,7 +8,7 @@
 
 - **Họ và tên:** Trần Đình Quang
 - **Mã số sinh viên:** K235480106057
-- **Lớp:** 59KTP
+- **Lớp:** 59KMT
 - **Môn học:** Phát triển ứng dụng trên thiết bị di động 
 - **Mã học phần:** TEE0419
 
