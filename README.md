@@ -1,4 +1,4 @@
-# Môn học: Phát triển ứng dụng trên thiết bị di động (Android)
+# Môn học: Phát triển ứng dụng trên thiết bị di động 
 
 - **Mã học phần:** TEE0419
 - **Bài tập:** Bài tập số 2 — Vibe coding ứng dụng Android với Google AI Studio
@@ -9,7 +9,7 @@
 - **Họ và tên:** Trần Đình Quang
 - **Mã số sinh viên:** K235480106057
 - **Lớp:** 59KMT
-- **Môn học:** Phát triển ứng dụng trên thiết bị di động (Android)
+- **Môn học:** Phát triển ứng dụng trên thiết bị di động 
 - **Mã học phần:** TEE0419
 
 ## 1. Giới thiệu đề tài
